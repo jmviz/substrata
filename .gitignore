@@ -1,0 +1,31 @@
+# Node
+node_modules/
+
+# WXT build output
+.output/
+.wxt/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment / secrets
+.env
+.env.*
+
+# Local test audio files
+native/substrata_host/testdata/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Editor
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,7 @@
+{
+  "name": "substrata_host",
+  "description": "substrata native messaging host — downloads YouTube audio via yt-dlp and transcribes via Whisper API",
+  "path": "PLACEHOLDER_WILL_BE_SET_BY_INSTALL_SCRIPT",
+  "type": "stdio",
+  "allowed_extensions": ["substrata@custom.extension"]
+}
